@@ -1,0 +1,5 @@
+python-dotenv
+bcrypt
+asyncio
+google-genai
+google-adk
